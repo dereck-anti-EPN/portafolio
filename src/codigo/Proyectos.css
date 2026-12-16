@@ -1,0 +1,51 @@
+.la_barra{
+    background-color: yellow;
+    color: black;
+    padding: 0.1rem 2rem;
+}
+.caja1{
+    background-color: yellow;
+    width: 30%;
+}
+.titulo1{
+    color: black;
+}
+.img1{
+    width: 30%;
+}
+.descripcion1{
+    color: black;
+    margin: 1rem;
+}
+
+
+.caja2{
+    background-color: yellow;
+    width: 30%;
+}
+.titulo2{
+    color: black;
+}
+.img2{
+    width: 30%;
+}
+.descripcion2{
+    color: black;
+    margin: 1rem;
+}
+
+.cajas{
+    display: flex;
+    padding: 1rem;
+    justify-content: center;
+    gap: 3rem;
+}
+
+@media(max-width:700px){
+    .img1{
+        width: 60%;
+    }
+    .img2{
+        width: 60%;
+    }
+}
