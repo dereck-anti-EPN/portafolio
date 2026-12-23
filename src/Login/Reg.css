@@ -1,0 +1,28 @@
+.regLetra{
+    color: white;
+}
+.regLetra1{
+    color: black;
+}
+.regCuadro{
+    background-color: yellow;
+    border-radius: 0.3rem;
+    width: 17rem;
+    height: 14rem;
+    display: grid;
+    justify-content: center;
+    margin: auto;
+}
+.inpCorreo{
+    width: 10rem;
+}
+.inpContra{
+    width: 10rem;
+}
+.btnReg{
+    border-radius: 0.3rem;
+    width: 5rem;
+    background-color: black;
+    margin-top: 1rem;
+    margin-left: 2rem;
+}

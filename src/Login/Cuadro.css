@@ -1,0 +1,23 @@
+.cuadrito{
+    background-color: yellow;
+    min-height: 10rem;
+    max-width: 17rem;
+    border-radius: 0.5rem;
+    margin: auto;
+
+    display: grid;
+    place-items: center;
+    gap: 1rem;
+}
+.escritura{
+    margin-left: 1rem;
+    margin-right: 1rem;
+}
+.cuadroLetra{
+    color: black;
+}
+.btnCuadro{
+    background-color: black;
+    display:flex;
+    border-radius: 0.3rem;
+}
